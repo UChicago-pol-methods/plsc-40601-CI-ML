@@ -2,6 +2,13 @@
   "year": 2026,
   "projects": [
     {
+      "slug": "lucas-cain",
+      "author": "Lucas Cain",
+      "title": "Tutorial: Marginal Effects Forest",
+      "has_source": false,
+      "has_pdf": false
+    },
+    {
       "slug": "kristoff-cao",
       "author": "Kristoff Cao",
       "title": "A “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation Theory",
@@ -19,6 +26,13 @@
       "slug": "sylvia-dou",
       "author": "Sylvia Dou",
       "title": "Debiasing LLM Surrogate Labels for Causal Inference",
+      "has_source": false,
+      "has_pdf": false
+    },
+    {
+      "slug": "brady-earley",
+      "author": "Brady Earley",
+      "title": "Synthetic Difference-in-Differences Tutorial",
       "has_source": false,
       "has_pdf": false
     },

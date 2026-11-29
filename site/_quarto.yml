@@ -7,9 +7,11 @@ project:
   resources:
     # Explicit publication list: never copy the full local review collection.
     - "projects/2026/index.html"
+    - "projects/2026/lucas-cain/**"
     - "projects/2026/kristoff-cao/**"
     - "projects/2026/andrew-doherty-munro/**"
     - "projects/2026/sylvia-dou/**"
+    - "projects/2026/brady-earley/**"
     - "projects/2026/shunyu-hao/**"
     - "projects/2026/enhan-liu/**"
     - "projects/2026/yidong-yang/**"
