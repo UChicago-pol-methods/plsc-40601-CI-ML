@@ -213,7 +213,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Student projects · 2026Tutorials on causal inference and machine learning, written by students in PLSC 40601 and shared with their permission.Tutorial: Marginal Effects ForestLucas Cain\nA “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation TheoryKristoff Cao\nDeep IV: A Flexible Approach for Counterfactual PredictionAndrew Doherty Munro\nDebiasing LLM Surrogate Labels for Causal InferenceSylvia Dou\nSynthetic Difference-in-Differences TutorialBrady Earley\nAIPW and Double Machine Learning: From Theory to CodeShunyu Hao\nDesign-Based Supervised Learning: A TutorialEnhan Liu\nFilling in the Counterfactual: A Tutorial on Matrix Completion Methods for Causal Inference in Panel DataYidong Yang\nDouble/Debiased Machine Learning for Causal Inference: An Application to Public Support for Military AlliancesJerry Zhang",
+    "text": "Student projects · 2026Tutorials on causal inference and machine learning, written by students in PLSC 40601 and shared with their permission.Tutorial: Marginal Effects ForestLucas Cain\nA “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation TheoryKristoff Cao\nDeep IV: A Flexible Approach for Counterfactual PredictionAndrew Doherty Munro\nDebiasing LLM Surrogate Labels for Causal InferenceSylvia Dou\nSynthetic Difference-in-Differences TutorialBrady Earley\nAIPW and Double Machine Learning: From Theory to CodeShunyu Hao\nTutorial: Meta-Learners for CATEsSophia Lipkin\nDesign-Based Supervised Learning: A TutorialEnhan Liu\nFilling in the Counterfactual: A Tutorial on Matrix Completion Methods for Causal Inference in Panel DataYidong Yang\nDouble/Debiased Machine Learning for Causal Inference: An Application to Public Support for Military AlliancesJerry Zhang",
     "crumbs": [
       "Projects"
     ]
@@ -532,6 +532,13 @@
     "title": "AIPW and Double Machine Learning: From Theory to Code",
     "section": "",
     "text": "Shunyu Hao. AIPW and Double Machine Learning: From Theory to Code"
+  },
+  {
+    "objectID": "projects/2026/sophia-lipkin/tutorial.html",
+    "href": "projects/2026/sophia-lipkin/tutorial.html",
+    "title": "Tutorial: Meta-Learners for CATEs",
+    "section": "",
+    "text": "Sophia Lipkin. Tutorial: Meta-Learners for CATEs"
   },
   {
     "objectID": "projects/2026/enhan-liu/tutorial.html",

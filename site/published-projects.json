@@ -38,6 +38,12 @@
       "publication_approved": true
     },
     {
+      "slug": "sophia-lipkin",
+      "author": "Sophia Lipkin",
+      "title": "Tutorial: Meta-Learners for CATEs",
+      "publication_approved": true
+    },
+    {
       "slug": "enhan-liu",
       "author": "Enhan Liu",
       "title": "Design-Based Supervised Learning: A Tutorial",
