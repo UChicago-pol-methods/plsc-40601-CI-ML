@@ -58,6 +58,13 @@
       "has_pdf": false
     },
     {
+      "slug": "nelu-wijegunasekera",
+      "author": "Nelu Wijegunasekera",
+      "title": "Meta-Learners for Estimating Heterogeneous Treatment Effects",
+      "has_source": false,
+      "has_pdf": false
+    },
+    {
       "slug": "yidong-yang",
       "author": "Yidong Yang",
       "title": "Filling in the Counterfactual: A Tutorial on Matrix Completion Methods for Causal Inference in Panel Data",
