@@ -2,6 +2,13 @@
   "year": 2026,
   "projects": [
     {
+      "slug": "eira-boralkar",
+      "author": "Eira Boralkar",
+      "title": "When Do Attention-Based Nudges Work Best?",
+      "has_source": false,
+      "has_pdf": false
+    },
+    {
       "slug": "lucas-cain",
       "author": "Lucas Cain",
       "title": "Tutorial: Marginal Effects Forest",
