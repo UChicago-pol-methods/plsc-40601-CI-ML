@@ -14,6 +14,12 @@
       "publication_approved": true
     },
     {
+      "slug": "david-crabtree",
+      "author": "David Crabtree",
+      "title": "Precise Estimates using Lasso in Experiments",
+      "publication_approved": true
+    },
+    {
       "slug": "andrew-doherty-munro",
       "author": "Andrew Doherty Munro",
       "title": "Deep IV: A Flexible Approach for Counterfactual Prediction",

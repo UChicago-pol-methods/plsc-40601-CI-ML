@@ -213,7 +213,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Student projects · 2026Tutorials on causal inference and machine learning, written by students in PLSC 40601 and shared with their permission.Tutorial: Marginal Effects ForestLucas Cain\nA “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation TheoryKristoff Cao\nDeep IV: A Flexible Approach for Counterfactual PredictionAndrew Doherty Munro\nDebiasing LLM Surrogate Labels for Causal InferenceSylvia Dou\nSynthetic Difference-in-Differences TutorialBrady Earley\nAIPW and Double Machine Learning: From Theory to CodeShunyu Hao\nTutorial: Meta-Learners for CATEsSophia Lipkin\nDesign-Based Supervised Learning: A TutorialEnhan Liu\nMeta-Learners for Estimating Heterogeneous Treatment EffectsNelu Wijegunasekera\nFilling in the Counterfactual: A Tutorial on Matrix Completion Methods for Causal Inference in Panel DataYidong Yang\nDouble/Debiased Machine Learning for Causal Inference: An Application to Public Support for Military AlliancesJerry Zhang",
+    "text": "Student projects · 2026Tutorials on causal inference and machine learning, written by students in PLSC 40601 and shared with their permission.Tutorial: Marginal Effects ForestLucas Cain\nA “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation TheoryKristoff Cao\nPrecise Estimates using Lasso in ExperimentsDavid Crabtree\nDeep IV: A Flexible Approach for Counterfactual PredictionAndrew Doherty Munro\nDebiasing LLM Surrogate Labels for Causal InferenceSylvia Dou\nSynthetic Difference-in-Differences TutorialBrady Earley\nAIPW and Double Machine Learning: From Theory to CodeShunyu Hao\nTutorial: Meta-Learners for CATEsSophia Lipkin\nDesign-Based Supervised Learning: A TutorialEnhan Liu\nMeta-Learners for Estimating Heterogeneous Treatment EffectsNelu Wijegunasekera\nFilling in the Counterfactual: A Tutorial on Matrix Completion Methods for Causal Inference in Panel DataYidong Yang\nDouble/Debiased Machine Learning for Causal Inference: An Application to Public Support for Military AlliancesJerry Zhang",
     "crumbs": [
       "Projects"
     ]
@@ -504,6 +504,13 @@
     "title": "A “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation Theory",
     "section": "",
     "text": "Kristoff Cao. A “Mathematical” Tutorial on Semi- and nonparametric Efficient Estimation Theory"
+  },
+  {
+    "objectID": "projects/2026/david-crabtree/tutorial.html",
+    "href": "projects/2026/david-crabtree/tutorial.html",
+    "title": "Precise Estimates using Lasso in Experiments",
+    "section": "",
+    "text": "David Crabtree. Precise Estimates using Lasso in Experiments"
   },
   {
     "objectID": "projects/2026/andrew-doherty-munro/tutorial.html",
